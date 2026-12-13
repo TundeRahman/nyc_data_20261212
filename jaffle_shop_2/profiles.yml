@@ -1,0 +1,12 @@
+jaffle_shop_2:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: '/workspaces/nyc_data_20261212/quickstart_five.duckdb'
+      extension_repositories:
+        - DuckDB v1.2.0
+      extensions:
+        - 
+      schema: main   # optional; defaults to main
+      threads: 4     # optional
